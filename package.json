@@ -27,8 +27,8 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.11",
-    "@tailwindcss/vite": "^4.3.3",
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.1",
     "drizzle-orm": "^0.45.4",
     "typescript": "^6.0.3"
